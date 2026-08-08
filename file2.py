@@ -1,1 +1,1 @@
-print("This is file2")
+print("This is modified file2 in hotfix")
